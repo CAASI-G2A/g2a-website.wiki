@@ -1,6 +1,6 @@
 To setup this application you need to have the following preinstalled on your system:
-* NodeJS/NPM (12+)
-* Python (3.6+)
+* [NodeJS/NPM](https://nodejs.org/en/) (12+)
+* [Python](https://www.python.org/) (3.6+)
 
 (optional, but recommended) Setup a virtual environment for the Python libraries:
 
