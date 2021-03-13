@@ -10,6 +10,7 @@ Then change to the frontend code directory (ex: /g2a-website/PPUC/frontend) and 
 
 Then build the React application assets with:
 ```npm run build```
+
 **NOTE:** If you're modifying the React application you can use ```npm run watch``` to have the application be built after you make a change to a file instead of building manually each time
 
 You can now change back to the main source code directory and start the backend/Django REST API with:
