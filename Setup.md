@@ -2,9 +2,19 @@ To setup this application you need to have the following preinstalled on your sy
 * NodeJS/NPM (12+)
 * Python (3.6+)
 
+(optional, but recommended) Setup a virtual environment for the Python libraries:
+
+```pip3 install virtualenv```
+```virtualenv venv```
+```./venv/Scripts/Activate```
+
 Then navigate to the root directory of the project source code (ex: /g2a-website/PPUC) and install the necessary Python libraries:
 
 ```pip3 install -r requirements.txt``` (or ```pip install -r requirements.txt``` for Windows)
+
+Next run the application setup code:
+
+```python3 manage.py runscript -v3 setup_app```
 
 Then change to the frontend code directory (ex: /g2a-website/PPUC/frontend) and install the necessary NodeJS modules:
 
