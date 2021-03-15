@@ -10,6 +10,10 @@ To deploy the site for the first time to PythonAnywhere (ie: you're setting up a
 8. Activate the virtual environment (```source ~/venv/bin/activate```)
 9. Install all python packages (```pip3 install -r g2a-website/PPUC/requirements.txt```)
 10. Set the virtual environment path in the PythonAnywhere webapp page under "Virtualenv" (ie: /home/USER/venv)
+    1. You should also set the source code path too (ie: ```/home/USER/g2a-website```)
+    2. Also set the static asset paths under "Static files:":
+        1. /static/ -> /home/USER/g2a-website/PPUC/PxPUC/static
+        2. /static/ -> /home/USER/g2a-website/PPUC/frontend/dist
 11. Install NPM/NodeJS (14+) via [NVM](https://github.com/nvm-sh/nvm) (assuming you're in the home directory, ```cd ~```)
     1. ```git clone https://github.com/creationix/nvm.git```
     2. ```source ~/nvm/nvm.sh```
@@ -21,5 +25,6 @@ To deploy the site for the first time to PythonAnywhere (ie: you're setting up a
     1. Set project home to ```project_home = '/home/USER/g2a-website/PPUC'```
     2. Change Django settings environment variable to ```os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'def.settings')```
     3. Set NPM path from system default to user installed ```os.environ['PATH'] = '/home/USER/nvm/versions/node/v14.16.0/bin:'+os.environ['PATH']```
-14. Check the website now
+14. Reload the WSGI file from the PythonAnywhere web panel
+15. Check the website now
 
