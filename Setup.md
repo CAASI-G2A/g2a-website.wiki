@@ -33,3 +33,10 @@ You can now change back to the main source code directory and start the backend/
 Now navigate your browser to:
 
 ```http://127.0.0.1:8000/PxPUC```
+
+## Making Changes
+After you're done making any necessary changes when you commit (ie: after running ```git commit -m "my message..."``` Husky will be started and run the following process (assuming you installed all necessary dependencies in the frontend directory above with ```npm install```):
+1. Code formatting on frontend/backend code with Prettier/Black respectively
+2. Run test cases for frontend/backend code with Jest/Django respectively
+3. Generate production frontend assets (JS+CSS) in ```frontend/dist``` (this is done to limit amount of necessary space on the production account)
+4. Finalizes commit process and adds any files generated from the above process
