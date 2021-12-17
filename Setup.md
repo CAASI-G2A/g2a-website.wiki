@@ -4,9 +4,15 @@ To setup this application you need to have the following preinstalled on your sy
 
 (optional, but recommended) Setup a virtual environment for the Python libraries:
 
-```pip3 install virtualenv``` \
-```virtualenv venv``` \
-```./venv/Scripts/Activate```
+`pip3 install virtualenv` \
+`virtualenv venv` 
+
+Then activate the virtual environment: \
+**Windows** \
+`./venv/Scripts/Activate` \
+**Mac/Linux** \
+`source env/bin/activate`
+
 
 Then navigate to the root directory of the project source code (ex: /g2a-website/PPUC) and install the necessary Python libraries:
 
