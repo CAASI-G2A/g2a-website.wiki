@@ -11,7 +11,7 @@ Then activate the virtual environment: \
 **Windows** \
 `./venv/Scripts/Activate` \
 **Mac/Linux** \
-`source env/bin/activate`
+`source venv/bin/activate`
 
 
 Then navigate to the root directory of the project source code (ex: /g2a-website/PPUC) and install the necessary Python libraries:
