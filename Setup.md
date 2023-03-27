@@ -1,5 +1,5 @@
 To setup this application you need to have the following preinstalled on your system:
-* [NodeJS/NPM](https://nodejs.org/en/) (12+)
+* [NodeJS/NPM](https://nodejs.org/en/) (12+) 
 * [Python](https://www.python.org/) (3.6+)
 
 (optional, but recommended) Setup a virtual environment for the Python libraries:
@@ -22,7 +22,7 @@ Next run the application setup code:
 
 ```python3 manage.py runscript -v3 setup_app```
 
-Then change to the frontend code directory (ex: /g2a-website/PPUC/frontend) and install the necessary NodeJS modules:
+Then change to the frontend code directory (ex: /g2a-website/PPUC/frontend) and install the necessary NodeJS modules (If you run into "npm ERR! code 1" at this step, try downloading an earlier version of node JS):
 
 ```npm install```
 
