@@ -1,3 +1,5 @@
+Assuming access to the CAASI notion, use this [setup](https://www.notion.so/caasi/Setting-Up-ACPP-Code-3f205e144a7b44aa8fee7bc369dd4f23) for a more in depth guide. This covers the same content, but has an image walkthrough to assist in the process.
+
 To setup this application you need to have the following preinstalled on your system:
 * [NodeJS/NPM](https://nodejs.org/en/) (12+) 
 * [Python](https://www.python.org/) (3.6+)
