@@ -19,6 +19,15 @@ There are several "flows" through the code that are particularly common and will
 * In the case of the older models (with a focus on contracts, sentences, and locations), this data read-in occurs within the setup scripts. In particular, `PPUC/scripts/add_contracts.py`. Add_contracts handles all of the populating for these important models and follows the conventions defined in models.py as mentioned above.
 * For the newer models, this data read in happens from the mastersheet as referenced above. This occurs in the setup script as well but within `PPUC/scripts/read_master_sheet.py`. To actually receive the contract text files from the master sheet, `PPUC/scripts/download_contracts.py` handles that. To reiterate, the last two mentioned scripts are only within the read-in-spreadsheet branch until that gets updated to the main branch.
 
+# Contract Display Flow
+* As mentioned above, the contracts themselves are assigned to locations based on their filenames. These contracts are manually put into the repository and can be found here: `PPUC/PxPUC/static/app/contracts_txt`
+* In the read-in-spreadsheet branch, there will be additional txt files that do not begin with the word "Pennsylvania". These txt files are the ones downloaded from the SP23 setup script and do not get used in displaying the contracts.
+* Similarly, `PPUC/PxPUC/static/app/contracts_pdf` has the PDFs of the contracts which get displayed as well.
+* After these contracts have been scanned and models have been populated as detailed above, a similar flow from backend to frontend exists that ultimately goes from views.py to a .jsx file, which happens to be `Location.jsx` in this case.
+* This component gets a location from a result that a user clicked on (this is the final step of the searching process as a user clicks on a borough name from the search results page) and a contract variable. 
+* Within a set of Tabs of a Tab Pane, a contract is simply dumped out line by line. This does not involve the sentence objects despite the fact that the contract is dumped out in a line by line way.
+* As far as scrolling and highlighting of the keywords go (a new feature also within the read-in-spreadsheet branch), a props variable called searchQuery is used. This searchQuery variable is the same searchQuery referenced above. It is shared amongst many components due to it existing in the parent component `App.jsx`. It is just the user's query they typed into the search bar. The scrolling is done within componentDidMount (a function called after React's render has finished execution) and the highlighting is done in the same location that the text dump is done.
+
 # FAQ Section
 * `Citizens.jsx` contains the front-end code and api.js references to get the appropriate database objects.
 > Note: Much of the Citizens.jsx code should be deprecated, as it refers to database columns (i.e. Location ID) that have no use for this specific application.
