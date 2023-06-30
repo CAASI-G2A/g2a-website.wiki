@@ -6,6 +6,8 @@ While some of these issues are bug reports, several others are purely for docume
 
 Another resource to keep track of ACPP documentation can be found here: https://docs.google.com/spreadsheets/d/1XnqoPGfsuycc4SptqZb5iCf3MmNsm5YtCluJ5kJf8Gw/edit#gid=0
 
+Finally, any extra documentation can be found in the ACPP Drive. The SU23 folder inside the ACPP Tech Team folder has the most updated documents: https://drive.google.com/drive/folders/1ucsRw8Hzy4NVZMuehi-G2tf4BS7lBK2u
+
 Some additional resources on important technologies we use:
 * Django - https://docs.djangoproject.com/en/4.0/intro/tutorial03/
 * React (class based components) - https://legacy.reactjs.org/docs/components-and-props.html
